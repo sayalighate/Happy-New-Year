@@ -1,10 +1,14 @@
-
+ import java.util.Scanner;
 class demo {
 
     public static void main(String[] args) throws InterruptedException
     {
-         int start;
-         start=10;
+        Scanner scanner=new Scanner(System.in);
+
+        System.out.println("Entet the Starting number for countdown:");
+        int start=scanner.nextInt();
+        
+    
 
     for (int i=start;i>0;i--)
     {
@@ -12,5 +16,6 @@ class demo {
         Thread.sleep(1000);
     }
         System.out.println("Happy New Year!!");
+        scanner.close();
     }
 }
